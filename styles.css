@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #24313f;
+  background: #f7fbfc;
+  line-height: 1.6;
+}
+
+.hero {
+  min-height: 520px;
+  background: linear-gradient(rgba(19, 69, 80, 0.72), rgba(19, 69, 80, 0.72)),
+    url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 24px 7%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.nav-btn,
+.primary-btn {
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.nav-btn {
+  color: white;
+  border: 2px solid white;
+  padding: 10px 18px;
+}
+
+.hero-content {
+  max-width: 670px;
+  margin-top: 130px;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 5vw, 4.5rem);
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 28px;
+}
+
+.primary-btn {
+  background: #ffffff;
+  color: #146272;
+  padding: 14px 24px;
+}
+
+.section {
+  padding: 70px 7%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.section h2 {
+  font-size: 2.1rem;
+  margin-bottom: 18px;
+  color: #146272;
+}
+
+.intro p,
+.contact p {
+  max-width: 780px;
+  font-size: 1.08rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.card,
+.contact-box {
+  background: white;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 12px 30px rgba(20, 98, 114, 0.11);
+}
+
+.card h3 {
+  color: #146272;
+  margin-bottom: 10px;
+}
+
+.why {
+  background: #eaf6f8;
+  max-width: none;
+}
+
+.why h2,
+.why ul {
+  max-width: 1150px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.why ul {
+  padding-left: 22px;
+  font-size: 1.08rem;
+}
+
+.contact-box {
+  margin-top: 24px;
+  max-width: 560px;
+}
+
+.contact-box a {
+  color: #146272;
+}
+
+footer {
+  text-align: center;
+  padding: 28px;
+  background: #12343b;
+  color: white;
+}
+
+@media (max-width: 800px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    margin-top: 90px;
+  }
+
+  nav {
+    gap: 16px;
+    align-items: flex-start;
+  }
+}
